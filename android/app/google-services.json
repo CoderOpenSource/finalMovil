@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "617959349911",
+    "project_id": "smartcart-a04b9",
+    "storage_bucket": "smartcart-a04b9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:617959349911:android:44de13d1a7f574494ad3d2",
+        "android_client_info": {
+          "package_name": "com.example.mapas_api"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBM-z8FvX6ElnScwAa6snfqwpqFLFRymuk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:617959349911:android:2bb21595c18bfa144ad3d2",
+        "android_client_info": {
+          "package_name": "com.example.sistema_creditos_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBM-z8FvX6ElnScwAa6snfqwpqFLFRymuk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
